@@ -18,4 +18,4 @@ f_out = FTW x f_clk / 2^32, clock 100 MHz, mỗi nấc switch ~97,66 kHz.
 4. Generate Bitstream.
 
 ## Kết quả mô phỏng
-![Sóng sin/cos](images/sim.png)
+![Sóng sin/cos](mophong/sim.png)
